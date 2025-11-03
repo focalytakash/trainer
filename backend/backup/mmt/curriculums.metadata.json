@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"courseId":{"$numberInt":"1"},"batchId":{"$numberInt":"1"}},"name":"courseId_1_batchId_1","background":true,"unique":true}],"uuid":"9e63c9e280844491b503157d19bd0581","collectionName":"curriculums","type":"collection"}

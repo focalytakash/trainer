@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"630a8d5fa327438cbd330a3183345870","collectionName":"crmleadstatuses","type":"collection"}

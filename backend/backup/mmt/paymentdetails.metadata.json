@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"paymentId":{"$numberDouble":"1.0"}},"name":"paymentId_1","unique":true}],"uuid":"bd499f0385094cc2bd2c3a9a7fa376c3","collectionName":"paymentdetails","type":"collection"}

@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"655c3cf58aea40a9b33da3450abe8a11","collectionName":"kycdocuments","type":"collection"}

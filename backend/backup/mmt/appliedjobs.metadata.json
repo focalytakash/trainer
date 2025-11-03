@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"_company":{"$numberDouble":"-1.0"}},"name":"_company_-1"},{"v":{"$numberInt":"2"},"key":{"_cadidate":{"$numberDouble":"-1.0"}},"name":"_cadidate_-1"}],"uuid":"b790b146236941e6a2c26f32380ce1c3","collectionName":"appliedjobs","type":"collection"}

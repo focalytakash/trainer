@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"b2ec09a22e5a490c828ec599cab6021e","collectionName":"coverletters","type":"collection"}
